@@ -1,0 +1,23 @@
+{
+  "username": "",
+  "password": "",
+  "cookie": "",
+  "departmentName": "口腔科",
+  "departmentCode": "",
+  "date": "",
+  "doctor": "",
+  "preferredRanges": [],
+  "patientId": "",
+  "patientCard": "",
+  "startDate": "",
+  "startTime": "",
+  "durationMinutes": 5,
+  "minIntervalMs": 1500,
+  "minRequestIntervalMs": 2000,
+  "jitterMs": 700,
+  "maxCandidates": 6,
+  "maxBackoffMs": 120000,
+  "maxConsecutiveErrors": 5,
+  "departmentCachePath": "departments.json",
+  "departmentCacheMaxAgeHours": 168
+}

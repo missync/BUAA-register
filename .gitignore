@@ -1,0 +1,41 @@
+# Project sensitive config & runtime files
+config.json
+config.*.json
+!config.example.json
+.env
+.env.*
+departments.json
+departments.json.*.tmp
+.booking.lock
+.last-lock.json
+debug/
+.tmp/
+*.log
+tests/.test-*/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
