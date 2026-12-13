@@ -62,6 +62,3 @@ python -m pip install -r requirements.txt
 | 取消最近一次待支付锁号 | `python main.py cancel` |
 
 锁号成功后，订单号保存在本地 `.last-lock.json`。`cancel` 从官方记录页查找这笔订单的取消入口，只处理页面明确显示待支付的订单；成功后删除本地记录。旧版本的锁号没有这份记录，需要在官方页面取消。
-
-取消入口必须能明确关联保存的订单号；无法识别时请在官方页面取消。真实取消接口尚未做实测验证。
-"# BUAA-register" 
